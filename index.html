@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BrightGrid Kent | Solar & Battery Installations</title>
+
+  <meta name="description" content="BrightGrid Kent connects homeowners with vetted solar and battery storage installers across Kent. Cut bills, store excess energy, and protect yourself from rising prices." />
+  <meta name="robots" content="index,follow" />
+
+  <style>
+    :root {
+      --bg: #050810;
+      --bg-alt: #0c111b;
+      --accent: #f5b637;
+      --accent-soft: rgba(245, 182, 55, 0.15);
+      --text: #f5f7ff;
+      --text-muted: #b2b7c7;
+    }
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    header {
+      padding: 1.5rem;
+      text-align: center;
+      background: var(--bg-alt);
+      border-bottom: 1px solid var(--accent-soft);
+    }
+    h1 {
+      margin: 0;
+      font-size: 2rem;
+      color: var(--accent);
+    }
+    section {
+      padding: 2rem 1.5rem;
+      max-width: 900px;
+      margin: auto;
+    }
+    #hero h2 {
+      font-size: 2rem;
+      color: var(--accent);
+    }
+    h2 {
+      margin-top: 0;
+    }
+    a,
+    button {
+      background: var(--accent);
+      color: #000;
+      padding: 0.7rem 1.2rem;
+      border-radius: 4px;
+      text-decoration: none;
+      font-weight: 600;
+      display: inline-block;
+      margin-top: 1rem;
+      cursor: pointer;
+      border: none;
+    }
+    a:hover,
+    button:hover {
+      filter: brightness(1.06);
+    }
+    ul, ol {
+      padding-left: 1.2rem;
+    }
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+    label {
+      font-size: 0.9rem;
+    }
+    input,
+    textarea {
+      padding: 0.8rem;
+      border-radius: 4px;
+      border: 1px solid var(--accent-soft);
+      background: var(--bg-alt);
+      color: var(--text);
+      font: inherit;
+    }
+    textarea {
+      min-height: 120px;
+      resize: vertical;
+    }
+    footer {
+      padding: 1.5rem;
+      text-align: center;
+      background: var(--bg-alt);
+      border-top: 1px solid var(--accent-soft);
+      margin-top: 2rem;
+      font-size: 0.9rem;
+      color: var(--text-muted);
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>BrightGrid Kent</h1>
+  <p>Solar Panels &amp; Battery Storage for Kent Homes</p>
+</header>
+
+<section id="hero">
+  <h2>Cut Your Bills. Gain Energy Independence.</h2>
+  <p>BrightGrid connects Kent homeowners with trusted, vetted solar installers.</p>
+  <a href="#contact">Get a Free Quote</a>
+</section>
+
+<section id="why">
+  <h2>Why Go Solar?</h2>
+  <ul>
+    <li>Reduce electricity bills</li>
+    <li>Store excess energy with home batteries</li>
+    <li>Protect yourself from rising energy prices</li>
+    <li>Increase home value</li>
+  </ul>
+</section>
+
+<section id="how">
+  <h2>How It Works</h2>
+  <ol>
+    <li>You request a quote</li>
+    <li>We assess your roof &amp; energy usage</li>
+    <li>We connect you with a vetted local installer</li>
+    <li>You get a full solar design &amp; proposal</li>
+  </ol>
+</section>
+
+<section id="areas">
+  <h2>Areas We Cover</h2>
+  <p>Kent • Tunbridge Wells • Tonbridge • Sevenoaks • Maidstone • Canterbury • Ashford</p>
+</section>
+
+<section id="faq">
+  <h2>FAQ</h2>
+  <p><strong>Do solar panels work in the UK?</strong> Yes — daylight is enough to generate power effectively.</p>
+  <p><strong>Do I need planning permission?</strong> Usually no, unless your home is listed.</p>
+</section>
+
+<section id="contact">
+  <h2>Request a Free Solar Quote</h2>
+  <form name="quote" method="POST" data-netlify="true">
+    <input type="hidden" name="form-name" value="quote" />
+    <label>Name</label>
+    <input type="text" name="name" required />
+
+    <label>Email</label>
+    <input type="email" name="email" required />
+
+    <label>Postcode</label>
+    <input type="text" name="postcode" required />
+
+    <label>Message (optional)</label>
+    <textarea name="message"></textarea>
+
+    <button type="submit">Submit</button>
+  </form>
+</section>
+
+<footer>
+  <p>© <span id="year"></span> BrightGrid Kent</p>
+</footer>
+
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
